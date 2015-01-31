@@ -1,5 +1,5 @@
 =head1 Projects
 
-Use this page to describe projects you want to work on at the hackathon.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from formats.  You can use  [[POD skeleton]], modified to your project's needs.
+Use this page to describe projects you want to work on at the hackathon.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from formats.  You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to your project's needs.
 
 =cut
