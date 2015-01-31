@@ -1,0 +1,27 @@
+=pod
+
+Use this page to describe projects you want to work on at the hackathon.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from formats.  
+
+        =head2 Project Name
+        
+        Description of project and goals for hackathon.
+        
+        =over 4
+        
+        =item * Web Site
+        
+        =item * Source Code Repository
+        
+        =item * Version Control System
+        
+        =back
+        
+        =head3 Tasks
+        
+        Describe individual tasks here.
+        
+        =head3 Participants
+        
+        Jill Hacker, jill@example.com, IRC handle: jillhack
+
+=cut
