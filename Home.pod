@@ -26,11 +26,11 @@ To be announced.
 
 =head1 Getting Ready for the Hackathon
 
-To come.
+See [[Getting Ready for the Hackathon]].
 
 =head1 Projects
 
-See Projects page.
+See [[Projects]].
 
 =cut
 
