@@ -1,0 +1,89 @@
+=head1 How Do I Get Ready for the Hackathon?
+
+=over 4
+
+=item 1 Select a project
+
+=over 4
+
+=item * Your own project
+
+If you have a project that you want to hack on and that others can hack on as well, post a brief description of it on the Projects page.  Include the location of your source code repository and the version control system you use.
+
+=item * Someone else's project
+
+If you don't have a project of your own, sign up for one or more of the projects posted by other participants on the Projects page.  Before the hackathon, make sure you have visited the source code repository and have a client installed for that project's version control system.
+
+=back
+
+=item 2 Get your laptop ready
+
+=over 4
+
+=item * Recent version of Perl or source code for your project
+
+Take this opportunity to upgrade to the latest stable release of Perl: Perl 5.20.1.  If hacking on the Perl 5 core distribution, you should have a checkout of the HEAD of blead:
+
+    % git clone git://perl5.git.perl.org/perl.git perl
+
+If you're using a Windows laptop, we recommend you have Strawberry Perl installed:  L<http://strawberryperl.com/>.
+
+If you're working on a project other than the Perl 5 core, have that project's source code installed before arriving at the event.
+
+=item * Developer tools
+
+C compiler and other command-line tools normally used for software development on your operating system.
+
+L<Perlbrew|http://www.perlbrew.pl/> will also prove useful for installation of Perl-related software.
+
+=item * Version control system client
+
+Find out what version control system (VCS) your project uses: Subversion, Git, Mercurial, etc., and have a client installed.
+
+=item * Wireless internet access
+
+You don't want to waste time during the hackathon trying to get on the wireless.
+
+=item * IRC client and other tools
+
+During the hackathon we will heavily use irc.perl.org:  F<#hackathon> for general purposes; other channels such as F<#p5p>, F<#qa>, F<#toolchain>, etc., as needed for specific projects.
+
+=item * Power supply
+
+Because you don't want your laptop to die only two hours into the event.
+
+=item * Data projector
+
+During the hackathon we hope to have a data projector available.  We will post the technical requirements for the projector when we know them.
+
+=back
+
+=item 3 Get your brain ready
+
+=over 4
+
+=item * Study the project you're working on
+
+If you are working on a project with fellow hackers, feel free to discuss it with them prior to the day of the event.
+
+=item * Know the basics of the VCS your project uses.
+
+A hackathon is a good place to learn B<advanced> features of a VCS from a fellow hacker, but you should come to the event already knowing the basics.
+
+=back
+
+=item 4 Other useful preparations
+
+=over 4
+
+=item * CPAN
+
+Perl libraries distributed under Open Source licenses are generally house on the Comprehensive Perl Archive Network (CPAN).  To place libraries on CPAN, you need a CPAN account, which you can obtain via L<PAUSE|http://pause.perl.org/pause/query?ACTION=request_id>.
+
+=item * Github
+
+Since many of our projects are hosted on L<Github|https://github.com/>, you should consider getting an account there prior to the hackathon.
+
+=back
+
+=cut
