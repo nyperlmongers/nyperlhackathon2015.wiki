@@ -1,5 +1,0 @@
-=pod
-
-Welcome to the New York Perl Hackathon 2015 Wiki!
-
-=cut
