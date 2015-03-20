@@ -10,6 +10,8 @@ Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 
 =head1 Location
 
+=over 4
+
 =item * B<Bloomberg Tower>
 
 =item * B<731 Lexington Ave ( between East 58 & 59 Sts ) >
@@ -17,6 +19,8 @@ Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 =item * B<New York, NY 10022 >
 
 =item * I<Please bring photo ID for presentation at security desk in lobby. A photo will be taken at security desk for your guest badge access. >
+
+=back
 
 =head2 Directions
 
