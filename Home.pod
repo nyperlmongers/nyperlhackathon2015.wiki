@@ -6,11 +6,13 @@ We will use this wiki to organize a Second New York Perl Hackathon (NYPH) in 201
 
 =head1 Date
 
-To be announced.
+Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 
 =head1 Location
 
-To be announced.
+Bloomberg Tower
+731 Lexington Ave ( between East 58 & 59 Sts )
+New York, NY 10022
 
 =head2 Directions
 
