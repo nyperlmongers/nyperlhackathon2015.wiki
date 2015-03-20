@@ -24,7 +24,11 @@ Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 
 =head2 Directions
 
-To come.
+Since the venue location is in midtown Manhattan, we recommend you do B<not> try to drive to the venue.  Take mass transit instead.
+
+731 Lexington Avenue is located on the east side of Lexington Avenue between East 58th and East 59th Streets.  There is also an entrance to the building from a plaza on the south side of East 59th Street between Lexington and Third Avenues.
+
+Subways:  IRT 4, 5 or 6 to 59th Street.  BMT N or R train to Lexington Avenue.  Consult the MTA's L<Weekender|http://web.mta.info/weekender.html> site for weekend changes in service that may be in effect on May 2.
 
 =head1 Sponsors
 
