@@ -2,4 +2,8 @@
 
 Use this page to describe projects you want to work on at the hackathon.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from formats.  You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to your project's needs.
 
+=head2 CPAN Meta YAML in Perl 5 Core Distribution
+
+See full description at [[CPAN Meta YAML in Perl 5 Core Distribution]]
+
 =cut
