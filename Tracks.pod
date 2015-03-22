@@ -1,0 +1,15 @@
+B<Tracks> are groups of Hackathon Projects which are thematically related.  At NYPH 2015, we expect to have several tracks, some of which will emerge before Hackathon Day and some of which will emerge on Hackathon Day itself.
+
+Below, please list a Track, provide a brief description of the Track, and provide wiki-formatted links to the individual Projects in the Track.
+
+=head2 Perl 5 Core Distribution
+
+These are Projects whose focus in the source code, tests and documentation in the Perl 5 core distribution, including CPAN libraries distributed as part of core.
+
+=over 4
+
+=item * [[CPAN Meta YAML in Perl 5 Core Distribution]]
+
+=back
+
+=cut
