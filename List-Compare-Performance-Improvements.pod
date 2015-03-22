@@ -1,0 +1,52 @@
+=head2 List-Compare: Performance Improvements
+
+List-Compare is a library which enables the user to compare two or more lists
+and determine set relationships such as intersection, union, symmetric
+difference, etc.  It began as a modularization of certain "recipes" in I<The
+Perl Cookbook> but grew in functionality and in modes of access.  It has both
+object-oriented and functional interfaces.  It made its CPAN debut in 2002.
+
+In early 2015 the author refactored many of the internal functions of
+List-Compare for the purpose of speeding up performance.  Between version 0.39
+and the current version, 0.49, most of the functions had their performance
+measurably improved.  (Those measurements may be found in certain of the
+commit messages.)  However, certain functions have not yet been refactored and
+so their performance is presumed to still be sub-optimal.
+
+=head3 Tasks
+
+The following four subroutines appear as methods in List::Compare (the
+object-oriented interface) and as functions in List::Compare::Functional.
+
+    is_LsubsetR
+    is_RsubsetL
+    is_LequivalentR
+    is_LdisjointR
+
+Benchmark their current performance, then refactor the internal subroutines
+underlying these four API-level subroutines.  Ensure that all existing tests
+continue to pass.  Prepare a patch for the author and attach it to the
+rt.cpan.org bug ticket listed below.
+
+=over 4
+
+=item * CPAN addresses: L<http://search.cpan.org/dist/List-Compare/>, 
+L<https://metacpan.org/pod/List::Compare>
+
+=item * CPAN Testers Results L<http://matrix.cpantesters.org/?dist=List-Compare>
+
+=item * Repository L<https://github.com/jkeenan/List-Compare>
+
+=item * Bug Tracker L<https://rt.cpan.org/Ticket/Display.html?id=102994>
+
+=back
+
+=head3 Participants
+
+[Enter your name, email address and IRC handle to become the first participant.]
+
+=head3 Track
+
+[[CPAN Authors Requests|Tracks]]
+
+=cut
