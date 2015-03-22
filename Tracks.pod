@@ -22,4 +22,11 @@ These are Projects whose focus in the source code, tests and documentation in th
 
 These are Projects where the author or maintainer of a CPAN distribution has requested that a Hackathon participant work on specific aspects of that distribution.
 
+=over 4
+
+=item * [[List Compare Performance Improvements]]
+
+=back
+
+
 =cut
