@@ -1,0 +1,39 @@
+=head2 sync-with-cpan: Tackle TODO items
+
+I<sync-with-cpan> is a program originally written by Abigail and added to the
+Perl 5 core distribution in 2012 as F<Porting/sync-with-cpan>.  Certain
+libraries primarily maintained on CPAN are distributed the Perl 5 core under
+the I<cpan/> directory.  The core distribution needs to be upgraded
+periodically to include the latest versions of these libraries as found on
+CPAN.  The purpose of I<sync-with-cpan> is to enable a Perl 5 release manager
+or committer to perform this upgrade more easily.
+
+There are a number of B<TODO> items listed in I<sync-with-cpan>'s
+documentation which can be seen by calling C<perldoc Porting/sync-with-cpan>
+from a checkout of the core distribution or in the respository at L<sync-with-cpan in perl git repository|http://perl5.git.perl.org/perl.git/blob/539023973b95d208601bd10848496eae785dcacc:/Porting/sync-with-cpan#l93>.
+
+=head3 Tasks
+
+Address one or more of the TODO items in F<Porting/sync-with-cpan>.  Using
+C<git-format-patch> prepare a patch with improvements and submit it via
+C<perlbug> to the Perl 5 issue tracker listed below.
+
+=head3 Resources
+
+=over 4
+
+=item * Perl 5 Source Code: C<git clone git://perl5.git.perl.org/perl.git perl>
+
+=item * Issue Tracker: L<https://rt.perl.org>
+
+=back
+
+=head3 Participants
+
+[Enter your name, email address and IRC handle to become the first participant.]
+
+=head3 Track
+
+[[Perl 5 Core Distribution|Tracks]]
+
+=cut
