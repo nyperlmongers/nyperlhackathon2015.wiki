@@ -6,4 +6,8 @@ Use this page to describe projects you want to work on at the hackathon.  This p
 
 See full description at [[CPAN Meta YAML in Perl 5 Core Distribution]]
 
+=head2 List-Compare Performance Improvements
+
+See full description at [[List-Compare Performance Improvements]]
+
 =cut
