@@ -10,4 +10,8 @@ See full description at [[CPAN Meta YAML in Perl 5 Core Distribution]]
 
 See full description at [[List-Compare Performance Improvements]]
 
+=head2 I<sync-with-cpan>: Tackle TODO items
+
+See full description at [[sync-with-cpan Tackle TODO items]]
+
 =cut
