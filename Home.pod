@@ -40,11 +40,15 @@ To be announced.
 
 =head1 Getting Ready for the Hackathon
 
-See [[Getting Ready for the Hackathon]].
+What you should know and do before Hackathon Day.  See [[Getting Ready for the Hackathon]].
 
 =head1 Projects
 
-See [[Projects]].
+Projects are the individual tasks you will work on on Hackathon Day.  You may create your own project or work on one created by someone else.  See [[Projects]].
+
+=head1 Tracks
+
+As Hackathon Day approaches, we will group thematically related Projects together in a Track so that participants can work on them together.  See [[Tracks]].
 
 =cut
 
