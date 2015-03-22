@@ -16,6 +16,8 @@ These are Projects whose focus in the source code, tests and documentation in th
 
 =item * [[CPAN Meta YAML in Perl 5 Core Distribution]]
 
+=item * [[sync with cpan Tackle TODO items]]
+
 =back
 
 =head2 CPAN Authors Requests
