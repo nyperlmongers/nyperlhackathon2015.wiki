@@ -4,6 +4,10 @@ B<Tracks> are groups of Hackathon Projects which are thematically related.  At N
 
 Below, please list a Track, provide a brief description of the Track, and provide wiki-formatted links to the individual Projects in the Track.
 
+=head2 CPAN Pull Request Challenge
+
+[to come]
+
 =head2 Perl 5 Core Distribution
 
 These are Projects whose focus in the source code, tests and documentation in the Perl 5 core distribution, including CPAN libraries distributed as part of core.
