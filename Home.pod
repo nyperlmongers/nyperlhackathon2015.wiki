@@ -48,7 +48,7 @@ What you should know and do before Hackathon Day.  See [[Getting Ready for the H
 
 =head1 Projects
 
-Projects are the individual tasks you will work on on Hackathon Day.  You may create your own project or work on one created by someone else.  See [[Projects]].
+Projects are the individual tasks you will work on on Hackathon Day.  You may create your own project or work on one created by someone else.  See [[Projects]] and sign up for a project.
 
 =head1 Tracks
 
