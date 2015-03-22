@@ -5,6 +5,8 @@ Use this page to describe projects you want to work on at the hackathon.  This p
         =head2 Project Name
         
         Description of project and goals for hackathon.
+
+        =head3 Resources
         
         =over 4
         
