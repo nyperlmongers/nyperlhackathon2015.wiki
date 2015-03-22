@@ -18,4 +18,8 @@ These are Projects whose focus in the source code, tests and documentation in th
 
 =back
 
+=head2 CPAN Authors Requests
+
+These are Projects where the author or maintainer of a CPAN distribution has requested that a Hackathon participant work on specific aspects of that distribution.
+
 =cut
