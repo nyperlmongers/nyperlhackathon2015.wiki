@@ -32,7 +32,11 @@ Subways:  IRT 4, 5 or 6 to 59th Street.  BMT N or R train to Lexington Avenue.  
 
 =head1 Sponsors
 
-To be announced.
+=over 4
+
+=item * Bloomberg, L.P.
+
+=back
 
 =head1 Theme
 
