@@ -1,0 +1,37 @@
+=pod
+
+=head2 Make HTTP::Tiny::UA Awesome! 
+        
+HTTP::Tiny::UA provides user-agent functionality built on top of HTTP::Tiny (which is closed to new features).
+
+=head3 Resources
+        
+=over 4
+        
+=item * https://github.com/dagolden/HTTP-Tiny-UA
+              
+=back
+        
+=head3 Goals
+
+=over
+
+=item *
+
+Get file upload working
+
+=back
+
+=head3 Tasks
+
+TBD
+
+=head3 Participants
+        
+David Golden, dagolden@cpan.org, IRC: xdg
+
+=head3 Track
+
+???
+
+=cut
