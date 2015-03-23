@@ -14,4 +14,8 @@ See full description at [[List-Compare Performance Improvements]]
 
 See full description at [[sync-with-cpan Tackle TODO items]]
 
+=head2 Make HTTP::Tiny::UA Awesome!
+
+See full description at [[Make HTTP::Tiny::UA Awesome!]]
+ 
 =cut
