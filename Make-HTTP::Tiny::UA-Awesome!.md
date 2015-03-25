@@ -28,6 +28,7 @@ TBD
 Add your name, email and social network handles below if you'd like to participate on this project and indicate what part of this project you're interested in working on.
 
 * David Golden, dagolden@cpan.org, IRC: xdg, twitter: [@xdg](http://twitter.com/xdg) – I'm interested in helping others have fun hacking!
+* David Farrell dfarrell@cpan.org, IRC: dnmfarrell, twitter: [@perltricks](http://twitter.com/perltricks) - I'm interested in adding HTTP2.0 functionality and helping with getting file uploads working
 
 ### Track
 
