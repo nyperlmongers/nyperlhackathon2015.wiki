@@ -22,7 +22,7 @@ If you don't have a project of your own, sign up for one or more of the projects
 
 =item * Recent version of Perl or source code for your project
 
-Take this opportunity to upgrade to the latest stable release of Perl: Perl 5.20.1.  If hacking on the Perl 5 core distribution, you should have a checkout of the HEAD of blead:
+Take this opportunity to upgrade to the latest stable release of Perl: Perl 5.20.2.  If hacking on the Perl 5 core distribution, you should have a checkout of the HEAD of blead:
 
     % git clone git://perl5.git.perl.org/perl.git perl
 
