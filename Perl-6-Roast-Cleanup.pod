@@ -1,0 +1,16 @@
+=head1 Perl 6 Roast Cleanup
+
+In anticipation of the Perl 6 Release in 2015, we want to make sure our test suite is in good shape. Tasks for this project can include
+
+=over 4
+
+=item * Insuring all todo/skipped tests have an RT that is documented in the test file
+
+=item * Fudging existing test files so they are run, even if they don't pass yet. 
+
+=item * Helping design a system that lets us cut a copy of the initial Perl 6 Spec from the roast repository.
+
+Roast is currently a living document that changes in concert with the various implementations. We need to pick a set of tests, and a version of those tests, that correspond to the Perl6-2015 spec. Should work with the existing "fudge" system used to mark tests for various implementations.
+
+
+
