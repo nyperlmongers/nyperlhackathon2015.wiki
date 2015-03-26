@@ -30,5 +30,8 @@ These are Projects where the author or maintainer of a CPAN distribution has req
 
 =back
 
+=head2 Perl 6
+
+These are Projects designed to improve the state of the Rakudo Perl 6 Compiler/Toolchain before the 2015 release this year, or to add/improve modules to the Perl 6 Ecosystem.
 
 =cut
