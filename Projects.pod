@@ -1,25 +1,36 @@
 =head1 Projects
 
-Use this page to describe projects you want to work on at the hackathon.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from formats.  You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to your project's needs.
+This page lists projects proposed for the NY Perl Hackathon 2015.
 
-=head2 CPAN Meta YAML in Perl 5 Core Distribution
+B<If you want to join a project>, find one that looks interesting to you and add your self to the participant section of the project page.
 
-See full description at [[CPAN Meta YAML in Perl 5 Core Distribution]]
+B<If you want to lead a project>, add your proposal here and fill out a description page.
+You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to your project's needs.
 
-=head2 List-Compare Performance Improvements
+=head2 List of project proposals
 
-See full description at [[List-Compare Performance Improvements]]
+=over
 
-=head2 I<sync-with-cpan>: Tackle TODO items
+=item *
 
-See full description at [[sync-with-cpan Tackle TODO items]]
+[[CPAN Meta YAML in Perl 5 Core Distribution]]
 
-=head2 Make HTTP::Tiny::UA Awesome!
+=item *
 
-See full description at [[Make HTTP::Tiny::UA Awesome!]]
+[[List-Compare Performance Improvements]]
 
-=head2 Perl 6 Roast Cleanup
+=item *
 
-See full description at [[Perl 6 Roast Cleanup]]
+[[sync-with-cpan Tackle TODO items]]
+
+=item *
+
+[[Make HTTP::Tiny::UA Awesome!]]
+
+=item *
+
+[[Perl 6 Roast Cleanup]]
+
+=back
 
 =cut
