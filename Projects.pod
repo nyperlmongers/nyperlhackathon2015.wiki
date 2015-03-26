@@ -17,5 +17,9 @@ See full description at [[sync-with-cpan Tackle TODO items]]
 =head2 Make HTTP::Tiny::UA Awesome!
 
 See full description at [[Make HTTP::Tiny::UA Awesome!]]
- 
+
+=head2 Perl 6 Roast Cleanup
+
+See full description at [[Perl 6 Roast Cleanup]]
+
 =cut
