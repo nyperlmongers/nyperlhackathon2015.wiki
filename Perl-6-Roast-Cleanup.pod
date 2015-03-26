@@ -2,6 +2,8 @@
 
 In anticipation of the Perl 6 Release in 2015, we want to make sure our test suite is in good shape. BTW, C<fudging> is a technical term; we have a fudge program that takes the existing test files and "fudges" them so that each implementation or backend of perl 6 can have a slightly different view of the same test file.
 
+This project can serve as a chance to get your feet wet with Perl 6; No particular knowledge about Perl 6 is required, but you'll get to see a lot of it.
+
 Tasks for this project can include
 
 =over 4
