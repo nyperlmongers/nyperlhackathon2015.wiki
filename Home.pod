@@ -1,8 +1,8 @@
 =pod
 
-Welcome to the Second New York Perl Hackathon wiki!
+Welcome to the wiki for B<New York Perl Hackathon 2015 (NYPH2015)>!
 
-We will use this wiki to organize a Second New York Perl Hackathon (NYPH) in 2015, much as we did L<New York Perl Hackathon 2013 Wiki|https://github.com/nyperlmongers/nyperlhackathon2013/wiki> to organize our first NYPH in March 2013.
+We will use this wiki to organize our second New York Perl Hackathon much as we used L<New York Perl Hackathon 2013 Wiki|https://github.com/nyperlmongers/nyperlhackathon2013/wiki> to organize our first NYPH in March 2013.
 
 =head1 Date
 
