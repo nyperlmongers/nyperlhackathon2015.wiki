@@ -1,4 +1,4 @@
-=pod
+=head2 Sponsorship Opportunities
 
 We are pleased to offer the following levels of sponsorship opportunities for NYPH2015.
 
@@ -20,7 +20,7 @@ We are pleased to offer the following levels of sponsorship opportunities for NY
 
 =back
 
-=item * Silver: $600
+=item * Silver: $300
 
 =over 4
 
@@ -36,6 +36,8 @@ We are pleased to offer the following levels of sponsorship opportunities for NY
 
 =item * Bronze: $150
 
+=over 4
+
 =item * Listing on wiki and Hackathon introductory slides.
 
 =item * Citation in opening and closing announcements.
@@ -43,5 +45,7 @@ We are pleased to offer the following levels of sponsorship opportunities for NY
 =back
 
 =back
+
+Contributions can be made via credit card at L<https://secure.meetup.com/The-New-York-Perl-Meetup-Group/contribute/>
 
 =cut
