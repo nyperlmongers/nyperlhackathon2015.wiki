@@ -40,13 +40,15 @@ Determine why t/porting/exec-bit.t is failing and correct it.  You will have to 
 =item * CPAN addresses: L<http://search.cpan.org/dist/CPAN-Meta-YAML/>, 
 L<https://metacpan.org/pod/CPAN::Meta::YAML>
 
-=item * CPAN Testers Results L<http://matrix.cpantesters.org/?dist=CPAN-Meta-YAML>
+=item * CPAN Testers Results: L<http://matrix.cpantesters.org/?dist=CPAN-Meta-YAML>
 
-=item * Repository L<https://github.com/dagolden/CPAN-Meta-YAML>
+=item * Repository: L<https://github.com/dagolden/CPAN-Meta-YAML>
 
-=item * Bug Tracker L<https://github.com/Perl-Toolchain-Gang/YAML-Tiny/issues>
+=item * Bug Tracker: L<https://github.com/Perl-Toolchain-Gang/YAML-Tiny/issues>
 
-=item * Perl 5 Source Code L<git clone git://perl5.git.perl.org/perl.git perl>
+=item * Perl 5 Source Code: L<git clone git://perl5.git.perl.org/perl.git perl>
+
+=item * Ticket in Perl 5 bug tracker: L<https://rt.perl.org/Ticket/Display.html?id=124093>
 
 =back
 
