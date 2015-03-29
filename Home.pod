@@ -34,9 +34,11 @@ Subways:  IRT 4, 5 or 6 to 59th Street.  BMT N or R train to Lexington Avenue.  
 
 =over 4
 
-=item * Bloomberg, L.P.
+=item * Platinum Sponsor: B<Bloomberg, L.P.>
 
 =back
+
+See [[Sponsorship Opportunities]] to learn how to become an official sponsor of NYPH2015.
 
 =head1 Theme
 
