@@ -6,7 +6,8 @@ Below, please list a Track, provide a brief description of the Track, and provid
 
 =head2 CPAN Pull Request Challenge
 
-[to come]
+If you don't have a project in mind, consider signing up for the Pull Request Challenge. 
+Here are the L<Cpan Pull Request Challenge Rules|http://blogs.perl.org/users/neilb/2015/01/more-details-on-the-cpan-pull-request-challenge.html>.
 
 =head2 Perl 5 Core Distribution
 
