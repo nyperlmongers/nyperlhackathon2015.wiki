@@ -1,50 +1,6 @@
 =head2 Sponsorship Opportunities
 
-We are pleased to offer the following levels of sponsorship opportunities for NYPH2015.
-
-=over 4
-
-=item * Gold: $600
-
-=over 4
-
-=item * Listing on wiki and Hackathon introductory slides.
-
-=item * Opportunity to provide own slide which will be included in introductory slides.
-
-=item * Citation in opening and closing announcements.
-
-=item * Listing for 12 months on New York Perl Meetup meetup.com site.
-
-=item * Hackathon participant gets to make recruiting pitch at midday announcements.
-
-=back
-
-=item * Silver: $300
-
-=over 4
-
-=item * Listing on wiki and Hackathon introductory slides.
-
-=item * Opportunity to provide own slide which will be included in introductory slides.
-
-=item * Citation in opening and closing announcements.
-
-=item * Listing for 12 months on New York Perl Meetup meetup.com site.
-
-=back
-
-=item * Bronze: $150
-
-=over 4
-
-=item * Listing on wiki and Hackathon introductory slides.
-
-=item * Citation in opening and closing announcements.
-
-=back
-
-=back
+We are pleased to offer Gold, Silver and Bronze levels of sponsorship opportunities for NYPH2015.  Please contact hackathon organizers Charlie Gonzalez (itcharlie at gmail dot com) and Jim Keenan (jkeen at verizon dot net) for more details.
 
 Contributions can be made via credit card at L<https://secure.meetup.com/The-New-York-Perl-Meetup-Group/contribute/>
 
