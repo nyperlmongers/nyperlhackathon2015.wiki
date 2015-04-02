@@ -18,7 +18,17 @@ Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 
 =item * B<New York, NY 10022 >
 
-=item * I<Please bring photo ID for presentation at security desk in lobby. A photo will be taken at security desk for your guest badge access. >
+=item * Special Notes:
+
+=over 4
+
+=item * Please bring photo ID for presentation at security desk in lobby. A photo will be taken at security desk for your guest badge access.
+
+=item * If you have mobility issues, please notify the conference organizers in advance, as wheelchair access to the conference room requires a staff-operated elevator.
+
+=item * If you have special dietary needs, please notify the conference organizers in advance.
+
+=back
 
 =back
 
