@@ -55,9 +55,33 @@ L<https://metacpan.org/pod/CPAN::Meta::YAML>
 =head3 Participants
 
 [Provide your name and email address to become the first participant in this project.]
+- Karen Etheridge, ether@cpan.org
 
 =head3 Track
 
 [[Perl 5 Core Distribution|Tracks]]
 
 =cut
+
+-----------------
+
+Jim: below is the patch that fixes this issue.
+
+```
+From 97a3b3382805dcb21acaae64b5db68b4dbbe3543 Mon Sep 17 00:00:00 2001
+From: Karen Etheridge <ether@cpan.org>
+Date: Sun, 5 Apr 2015 10:32:59 -0700
+Subject: [PATCH] set +x on this executable, as it is in the cpan distribution
+
+---
+ cpan/CPAN-Meta-YAML/t/tml | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ mode change 100644 => 100755 cpan/CPAN-Meta-YAML/t/tml
+
+diff --git a/cpan/CPAN-Meta-YAML/t/tml b/cpan/CPAN-Meta-YAML/t/tml
+old mode 100644
+new mode 100755
+-- 
+2.3.2
+
+```
