@@ -31,6 +31,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 [[Perl 6 Roast Cleanup]]
 
+=item *
+
+[[Test-Benchmark:  Adapt tests to modern architectures]]
+
 =back
 
 =cut
