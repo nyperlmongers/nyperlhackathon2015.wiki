@@ -23,11 +23,13 @@ These are Projects whose focus in the source code, tests and documentation in th
 
 =head2 CPAN Authors Requests
 
-These are Projects where the author or maintainer of a CPAN distribution has requested that a Hackathon participant work on specific aspects of that distribution.
+These are Projects where the author or maintainer of a CPAN distribution or a Hackathon participant has requested that a Hackathon participant work on specific aspects of that distribution.
 
 =over 4
 
 =item * [[List Compare Performance Improvements]]
+
+=item * [[Test-Benchmark:  Adapt tests to modern architectures]]
 
 =back
 
