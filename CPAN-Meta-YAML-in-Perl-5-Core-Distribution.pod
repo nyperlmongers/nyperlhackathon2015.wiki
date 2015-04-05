@@ -61,11 +61,13 @@ L<https://metacpan.org/pod/CPAN::Meta::YAML>
 
 [[Perl 5 Core Distribution|Tracks]]
 
-=cut
-
------------------
+=head3 RESOLUTION
 
 Jim: below is the patch that fixes this issue.
+
+=begin html
+
+<pre>
 
 ```
 From 97a3b3382805dcb21acaae64b5db68b4dbbe3543 Mon Sep 17 00:00:00 2001
@@ -85,3 +87,10 @@ new mode 100755
 2.3.2
 
 ```
+
+</pre>
+
+=end html
+
+=cut
+
