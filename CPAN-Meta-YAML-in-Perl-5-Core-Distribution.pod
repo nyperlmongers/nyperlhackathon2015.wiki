@@ -63,7 +63,7 @@ L<https://metacpan.org/pod/CPAN::Meta::YAML>
 
 =head3 RESOLUTION
 
-Jim: below is the patch that fixes this issue.
+Jim: below is the patch that fixes this issue. I also attached it to L<https://rt.perl.org/Ticket/Display.html?id=124093>.
 
 =begin html
 
