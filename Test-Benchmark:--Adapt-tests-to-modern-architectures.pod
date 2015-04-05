@@ -74,9 +74,7 @@ submit it to existing bug report.
 
 =back
 
-=item * Version Control System
-
-N/A.
+=item * Version Control System: N/A.
 
 =back
 
