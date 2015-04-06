@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Projects
 
 This page lists projects proposed for the NY Perl Hackathon 2015.
