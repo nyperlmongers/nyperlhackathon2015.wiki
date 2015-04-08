@@ -18,6 +18,8 @@ Various MetaCPAN improvements and MetaCPAN-related hacking
 
 MetaCPAN has lots of areas to work on, including Perl, JavaScript, CSS (Bootstrap 3), Vagrant, Puppet and Elasticsearch.  Some potential projects:
 
+=over 4
+
 =item * Adding keyboard shortcuts to MetaCPAN release pages (JavaScript)
 
 These would work much like Github's shortcuts.  For instance "gp" would link to the Github pull requests for this release (if it's on Github). "ga" would link to the release author's page.  "gr" would like to the release page (if you're on a module page, for instance).
@@ -33,6 +35,8 @@ The issue list is constantly changing, but a sampling can be found here https://
 =item * Convert OrePAN2 from Class::Accessor::Lite to Moo + Type::Tiny + MooX::Options
 
 The internals of OrePAN2 would be greatly simplified with this conversion.  This isn't strictly a MetaCPAN-related task, but it would be helpful to see this done.  This task wouldn't need to cover all of the modules in order to be useful.  Even a partial conversion would be great.
+
+=back
 
 =head3 Participants
 
