@@ -38,6 +38,7 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 
 =item - google for the module, just in case you find someone's blog post saying
    "I wish Foo::Bar did ..."
+
 =back
 
 =head3 List of cpan distributions will be posted here:
