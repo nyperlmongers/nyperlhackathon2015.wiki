@@ -1,0 +1,44 @@
+=pod
+
+=head2 Mini Pull Request Challenge
+
+I<Mini Pull Request Challenge> 
+
+
+=head3 How it works
+
+I<Mini Pull Request Challenge> is meant to be a short introduction of the Original Pull Request Challenge.
+A list of cpan distributions will be posted on this same page 1 day before the hackathon. Hackathon participants will  choose a cpan distribution on the day of the hackathon to work on. 
+
+
+=head3 Suggestions on how to tackle a cpan distribution assingment.
+
+ - check the bug list (both RT & github)
+ - are there CPAN Testers fails?
+ - look at the author's page on CPANTS
+ - Is there a todo list in the doc, or a TODO file in the dist?
+ - what's the test coverage like? (cpancover.com and Devel::Cover)
+ - does it depend on any questionable modules that could be switch to better ones?
+ - can any dependencies be changed to require-on-demand rather than always-use?
+ - doc improvements (good abstract, good first para, good SYNOPSIS, good SEE ALSO)
+ - Run Perl::Critic on it
+ - depending on the module (eg something that might process large log files),
+   look at performance with Devel::NYTProf)
+ - google for the module, just in case you find someone's blog post saying
+   "I wish Foo::Bar did ..."
+
+=over 4
+
+=head3 List of cpan distributions will be posted here:
+
+=back
+
+=head3 Participants
+
+[Enter your name, email address and IRC handle to become the first participant.]
+
+=head3 Track
+
+ [[Mini Pull Request Challenge |Track]]
+
+=cut
