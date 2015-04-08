@@ -49,6 +49,6 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 
 =head3 Track
 
- [[Mini Pull Request Challenge |Tracks ]]
+[[Mini Pull Request Challenge|Tracks]]
 
 =cut
