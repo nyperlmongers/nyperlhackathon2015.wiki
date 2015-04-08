@@ -2,7 +2,7 @@
 
 =head2 Mini CPAN Pull Request Challenge
 
-I<Mini Pull Request Challenge> 
+I<Mini CPAN Pull Request Challenge> 
 
 
 =head3 How it works
