@@ -7,8 +7,8 @@ I<Mini Pull Request Challenge>
 
 =head3 How it works
 
-I<Mini Pull Request Challenge> is meant to be a short introduction of the L<Original Pull Request Challenge|http://cpan-prc.org/>.
-A list of cpan distributions will be posted on this same page 1 day before the hackathon. Hackathon participants will  choose a cpan distribution on the day of the hackathon to work on. 
+I<Mini Pull Request Challenge> is meant to be a short introduction to the L<Original Pull Request Challenge|http://cpan-prc.org/>.
+A list of cpan distributions will be posted on this same page 1 day before the hackathon begins. Hackathon participants will  choose a cpan distribution on the day of the hackathon to work on. 
 
 
 =head3 Suggestions on how to tackle a cpan distribution assingment.
@@ -32,7 +32,6 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 =head3 List of cpan distributions will be posted here:
 
 =back
-
 =head3 Participants
 
 [Enter your name, email address and IRC handle to become the first participant.]
