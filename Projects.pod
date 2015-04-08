@@ -39,11 +39,7 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 =item *
 
-=item *
-
 [[MetaCPAN Hacking]]
-
-L<“What links here” backlinks box for MetaCPAN POD pages|http://www.nntp.perl.org/group/perl.module-authors/;msgid=20150404112002.GI1122@timac-2.local>
 
 =back
 
