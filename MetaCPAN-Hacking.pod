@@ -36,6 +36,10 @@ The issue list is constantly changing, but a sampling can be found here https://
 
 The internals of OrePAN2 would be greatly simplified with this conversion.  This isn't strictly a MetaCPAN-related task, but it would be helpful to see this done.  This task wouldn't need to cover all of the modules in order to be useful.  Even a partial conversion would be great.
 
+=item * "What Links Here" for MetaCPAN Pod Pages
+
+From discussion on the perl.module-authors list.  See: L<Backlinks box for MetaCPAN POD pages|http://www.nntp.perl.org/group/perl.module-authors/;msgid=20150404112002.GI1122@timac-2.local>
+
 =back
 
 =head3 Participants
