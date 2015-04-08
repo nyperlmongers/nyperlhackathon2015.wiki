@@ -2,7 +2,9 @@
 
 Use this page to describe projects you want to work on at the hackathon.
 
-While on this page, click on the B<Edit> button in the upper-right-hand corner.  This will open a new, blank page in the Hackathon wiki.  This page is formatted with POD, so you can follow the example of projects already posted; just select "Pod" from the drop-down for B<Edit mode>.  Give your page a B<Title>, then write your submission in POD in the large box.  Click on the B<Preview> tab to view your submission; click on the B<Write> tab to resume editing your submission; click B<Save Page> to submit.
+While on this page, click on the B<New Page> button in the upper-right-hand corner.  This will open a new, blank page in the Hackathon wiki.  On that new page -- not on this page -- select B<Pod> from the drop-down for B<Edit mode>.  Give your page a B<Title>, then write your submission in POD in the large box.  Click on the B<Preview> tab to view your submission; click on the B<Write> tab to resume editing your submission; click B<Save Page> to submit.
+
+You can pick up some keystrokes to use as a template on that new page from below:
 
         =head2 Project Name
         
