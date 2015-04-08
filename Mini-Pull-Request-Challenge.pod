@@ -7,7 +7,7 @@ I<Mini Pull Request Challenge>
 
 =head3 How it works
 
-I<Mini Pull Request Challenge> is meant to be a short introduction of the Original Pull Request Challenge.
+I<Mini Pull Request Challenge> is meant to be a short introduction of the L<Original Pull Request Challenge|http://cpan-prc.org/>.
 A list of cpan distributions will be posted on this same page 1 day before the hackathon. Hackathon participants will  choose a cpan distribution on the day of the hackathon to work on. 
 
 
