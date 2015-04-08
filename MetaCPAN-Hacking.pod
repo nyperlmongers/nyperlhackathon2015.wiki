@@ -1,47 +1,45 @@
-=pod
+=head2 MetaCPAN Hacking
 
-        =head2 MetaCPAN Hacking
-        
-        Various MetaCPAN improvements and MetaCPAN-related hacking
+Various MetaCPAN improvements and MetaCPAN-related hacking
 
-        =head3 Resources
-        
-        =over 4
-        
-        =item * https://metacpan.org
-        
-        =item * https://github.com/CPAN-API
-        
-        =item * https://github.com/CPAN-API/metacpan-developer
-        
-        =back
-        
-        =head3 Tasks
-        
-        MetaCPAN has lots of areas to work on, including Perl, JavaScript, CSS (Bootstrap 3), Vagrant, Puppet and Elasticsearch.  Some potential projects:
+=head3 Resources
 
-        =item * Adding keyboard shortcuts to MetaCPAN release pages (JavaScript)
+=over 4
 
-        These would work much like Github's shortcuts.  For instance "gp" would link to the Github pull requests for this release (if it's on Github). "ga" would link to the release author's page.  "gr" would like to the release page (if you're on a module page, for instance).
+=item * https://metacpan.org
 
-        =item * Adding MetaCPAN support to GitHub::MergeVelocity (Perl)
+=item * https://github.com/CPAN-API
 
-        This is a tool for determining how likely it is that your pull request will be merged into a given repository.  With MetaCPAN support, we could add a --pauseid flag to the CLI.  This would then find all the GitHub repositories among an author's latest releases and then score each of these repos based on how friendly they are to pull requests.
+=item * https://github.com/CPAN-API/metacpan-developer
 
-        =item * Fix various outstanding issues
+=back
 
-        The issue list is constantly changing, but a sampling can be found here https://github.com/CPAN-API/metacpan-web/issues
+=head3 Tasks
 
-        =item * Convert OrePAN2 from Class::Accessor::Lite to Moo + Type::Tiny + MooX::Options
+MetaCPAN has lots of areas to work on, including Perl, JavaScript, CSS (Bootstrap 3), Vagrant, Puppet and Elasticsearch.  Some potential projects:
 
-        The internals of OrePAN2 would be greatly simplified with this conversion.  This isn't strictly a MetaCPAN-related task, but it would be helpful to see this done.  This task wouldn't need to cover all of the modules in order to be useful.  Even a partial conversion would be great.
-        
-        =head3 Participants
-        
-        Olaf Alders, olaf@wundersolutions.com, IRC handle: oalders
+=item * Adding keyboard shortcuts to MetaCPAN release pages (JavaScript)
 
-        =head3 Track
+These would work much like Github's shortcuts.  For instance "gp" would link to the Github pull requests for this release (if it's on Github). "ga" would link to the release author's page.  "gr" would like to the release page (if you're on a module page, for instance).
 
-        [[MetaCPAN|MetaCPAN]]
+=item * Adding MetaCPAN support to GitHub::MergeVelocity (Perl)
+
+This is a tool for determining how likely it is that your pull request will be merged into a given repository.  With MetaCPAN support, we could add a --pauseid flag to the CLI.  This would then find all the GitHub repositories among an author's latest releases and then score each of these repos based on how friendly they are to pull requests.
+
+=item * Fix various outstanding issues
+
+The issue list is constantly changing, but a sampling can be found here https://github.com/CPAN-API/metacpan-web/issues
+
+=item * Convert OrePAN2 from Class::Accessor::Lite to Moo + Type::Tiny + MooX::Options
+
+The internals of OrePAN2 would be greatly simplified with this conversion.  This isn't strictly a MetaCPAN-related task, but it would be helpful to see this done.  This task wouldn't need to cover all of the modules in order to be useful.  Even a partial conversion would be great.
+
+=head3 Participants
+
+Olaf Alders, olaf@wundersolutions.com, IRC handle: oalders
+
+=head3 Track
+
+[[CPAN Authors Requests|Tracks]]
 
 =cut
