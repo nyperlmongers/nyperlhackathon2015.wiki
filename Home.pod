@@ -22,6 +22,8 @@ Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
 
 =over 4
 
+=item * To facilitate building access on Hackathon day, please register in advance at the L<New York Perl Meetup page for this event|http://www.meetup.com/The-New-York-Perl-Meetup-Group/events/221319780/>.
+
 =item * Please bring photo ID for presentation at security desk in lobby. A photo will be taken at security desk for your guest badge access.
 
 =item * If you have mobility issues, please notify the conference organizers in advance, as wheelchair access to the conference room requires a staff-operated elevator.
