@@ -2,7 +2,21 @@
 
 =over 4
 
-=item 1 Select a project
+=item 1 Registration
+
+=over 4
+
+=item * To facilitate building access on Hackathon day, please register in advance at the L<New York Perl Meetup page for this event|http://www.meetup.com/The-New-York-Perl-Meetup-Group/events/221319780/>.
+
+=item * Please bring photo ID for presentation at security desk in lobby. A photo will be taken at security desk for your guest badge access.
+
+=item * If you have mobility issues, please notify the conference organizers in advance, as wheelchair access to the conference room requires a staff-operated elevator.
+
+=item * If you have special dietary needs, please notify the conference organizers in advance.
+
+=back
+
+=item 2 Select a project
 
 =over 4
 
@@ -16,7 +30,7 @@ If you don't have a project of your own, sign up for one or more of the projects
 
 =back
 
-=item 2 Get your laptop ready
+=item 3 Get your laptop ready
 
 =over 4
 
@@ -58,7 +72,7 @@ During the hackathon we hope to have a data projector available.  We will post t
 
 =back
 
-=item 3 Get your brain ready
+=item 4 Get your brain ready
 
 =over 4
 
@@ -72,7 +86,7 @@ A hackathon is a good place to learn B<advanced> features of a VCS from a fellow
 
 =back
 
-=item 4 Other useful preparations
+=item 5 Other useful preparations
 
 =over 4
 
