@@ -19,6 +19,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 =item *
 
+[[Mini CPAN Pull Request Challenge]]
+
+=item *
+
 [[List-Compare Performance Improvements]]
 
 =item *
