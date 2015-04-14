@@ -19,3 +19,8 @@ Roast is currently a living document that changes in concert with the various im
 =item  * Actually fixing Rakudo Perl 6 so it passes fudged tests! 
 
 =back
+
+
+=head3 Participants
+
+Justin DeVuyst, justin@devuyst.com
