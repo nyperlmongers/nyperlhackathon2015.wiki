@@ -45,6 +45,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 [[MetaCPAN Hacking]]
 
+=item *
+
+[[File-Path Hacking]]
+
 =back
 
 =cut
