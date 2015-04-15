@@ -33,6 +33,8 @@ These are Projects where the author or maintainer of a CPAN distribution or a Ha
 
 =item * [[MetaCPAN Hacking]]
 
+=item * [[File Path Hacking]]
+
 =back
 
 =head2 Perl 6
