@@ -1,0 +1,39 @@
+=head2 File-Path Hacking
+
+F<File::Path> is a module distributed with the Perl 5 core distribution which
+provides functions to create or remove directory trees (C<perldoc
+File::Path>).  It is maintained on CPAN but hasn't been getting sufficient
+attention.  Its maintainers are encouraging NYPH participants to study issues
+in its bug queue and submit patches.
+
+=head3 Resources
+
+=over 4
+
+=item * Bug Tracker
+
+L<File-Path on rt.cpan.org|https://rt.cpan.org/Dist/Display.html?Name=File-Path>
+
+=item * Source Code Repository
+
+TK
+
+=item * Version Control System
+
+TK
+
+=back
+
+=head3 Tasks
+
+Describe individual tasks here.
+
+=head3 Participants
+
+[Enter your name, email address and IRC handle to become the first participant.]
+
+=head3 Track
+
+[CPAN Authors Request|Track]]
+
+=cut
