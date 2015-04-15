@@ -34,6 +34,6 @@ Describe individual tasks here.
 
 =head3 Track
 
-[CPAN Authors Requests|Track]]
+[CPAN Authors Requests|Tracks]]
 
 =cut
