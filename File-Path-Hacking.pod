@@ -26,7 +26,7 @@ TK
 
 =head3 Tasks
 
-Describe individual tasks here.
+See the individual bug reports at the link above.  Windows users:  Several of these bug reports are Windows-specific and would benefit from your attention.
 
 =head3 Participants
 
