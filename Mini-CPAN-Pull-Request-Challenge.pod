@@ -10,6 +10,22 @@ I<Mini CPAN Pull Request Challenge>
 I<Mini CPAN Pull Request Challenge> is meant to be a short introduction to the L<Original CPAN Pull Request Challenge|http://cpan-prc.org/>.
 A list of cpan distributions will be posted on this same page 1 day before the hackathon begins. Hackathon participants will  choose a cpan distribution on the day of the hackathon to work on. 
 
+=head3 General Approach
+
+=over 2
+
+=item - Find something to do on the dist
+
+=item - Email the dist's author or file an issue (RT or github) to let the author
+    know your idea. See if they're on IRC and ask them there. They might not reply to the
+    email in time, but they may [see thought below].
+
+=item - Create a branch for each distinct change (don't do one big branch+PR if you're doing
+    a number of very different changes)
+
+=item - Submit PRs
+
+=back
 
 =head3 Suggestions on how to tackle a cpan distribution assignment.
 
@@ -39,7 +55,11 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 =item - Google for the module, just in case you find someone's blog post saying
    "I wish Foo::Bar did ..."
 
+=item - You can find more ideas for things to do at:
+        L<Pull Request Ideas |https://github.com/CPAN-PRC/resources/wiki/Pull-Request-Ideas>
+
 =back
+
 
 =head3 List of cpan distributions will be posted here:
 
