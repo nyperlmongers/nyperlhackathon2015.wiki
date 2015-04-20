@@ -17,8 +17,7 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 =item - Find something to do on the dist
 
 =item - Email the dist's author or file an issue (RT or github) to let the author
-    know your idea. See if they're on IRC and ask them there. They might not reply to the
-    email in time, but they may [see thought below].
+    know your idea. See if they're on IRC and ask them there.
 
 =item - Create a branch for each distinct change (don't do one big branch+PR if you're doing
     a number of very different changes)
