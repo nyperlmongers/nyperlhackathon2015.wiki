@@ -20,7 +20,33 @@ Roast is currently a living document that changes in concert with the various im
 
 =back
 
+=head2 Getting Ready
 
-=head3 Participants
+If you want to be able to get an head start, you'll want to bring a laptop that already has a working Perl 6 Rakudo checkout. Follow these steps to have a Perl 6 you can hack on.
+
+=over 4
+
+=item * Clone Rakudo
+
+C<git@github.com:rakudo/rakudo.git> is the ssh clone url from github. 
+
+=item * Build Rakudo
+
+Rakudo has multiple possible backends; for speed of development and completeness, we'll be using the MoarVM backend for this project. First we configure Rakudo for installation in our build directory (./install) with:
+
+C<perl Configure.pl --backends=moar --gen-moar>
+
+This requires that you have git in your path and will grab a copy of NQP (Not Quite Perl 6), which in turn will grab a copy of the MoarVM (a virtual machine designed and built specifically for Perl 6). If you can't get a git binary, I can step you through on the day off to clone things into the proper places for building. Once the config is done, then build it:
+
+C<make -j install>    or C<nmake install>
+
+This will generate a C<./perl6> executable. You can now experiment with ./perl6 - there's a REPL prompt if executed with no args, it supports -e like C<./perl>.
+
+To run the rakudo-specific tests, use C<make test>. To run the specification tests, use C<make spectest> or C<make stresstest> (The latter runs a lot more tests, some long running). The last two targets here will check out a copy of the perl 6 test suite locally via git again.
+
+
+=back 
+
+=head2 Participants
 
 Justin DeVuyst, justin@devuyst.com
