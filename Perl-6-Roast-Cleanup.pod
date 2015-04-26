@@ -4,6 +4,8 @@ In anticipation of the Perl 6 Release in 2015, we want to make sure our test sui
 
 This project can serve as a chance to get your feet wet with Perl 6; No particular knowledge about Perl 6 is required, but you'll get to see a lot of it.
 
+Note that Rakudo is the name of the most complete Perl 6 compiler; it will be the first one that is shipped to meet the Perl 6 spec.
+
 Tasks for this project can include
 
 =over 4
@@ -41,6 +43,8 @@ This requires that you have git in your path and will grab a copy of NQP (Not Qu
 C<make -j install>    or C<nmake install>
 
 This will generate a C<./perl6> executable. You can now experiment with ./perl6 - there's a REPL prompt if executed with no args, it supports -e like C<./perl>.
+
+=item * Test Rakudo
 
 To run the rakudo-specific tests, use C<make test>. To run the specification tests, use C<make spectest> or C<make stresstest> (The latter runs a lot more tests, some long running). The last two targets here will check out a copy of the perl 6 test suite locally via git again.
 
