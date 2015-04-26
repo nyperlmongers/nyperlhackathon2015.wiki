@@ -35,6 +35,8 @@ These are Projects where the author or maintainer of a CPAN distribution or a Ha
 
 =item * [[File Path Hacking]]
 
+=item * [[Evaluate Module-CoreList-More]]
+
 =back
 
 =head2 Perl 6
