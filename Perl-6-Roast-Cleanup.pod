@@ -44,6 +44,9 @@ This will generate a C<./perl6> executable. You can now experiment with ./perl6 
 
 To run the rakudo-specific tests, use C<make test>. To run the specification tests, use C<make spectest> or C<make stresstest> (The latter runs a lot more tests, some long running). The last two targets here will check out a copy of the perl 6 test suite locally via git again.
 
+=head2 Other Resources
+
+Now that you have a working copy of Perl 6 locally, check out L<http://examples.perl6.org/>, L<http://docs.perl6.org/>, and L<http://design.perl6.org/> for sample code, docs, and design docs.
 
 =back 
 
@@ -52,4 +55,3 @@ To run the rakudo-specific tests, use C<make test>. To run the specification tes
 Will Coleda, will@coleda.com (Mentor)
 
 Justin DeVuyst, justin@devuyst.com
-
