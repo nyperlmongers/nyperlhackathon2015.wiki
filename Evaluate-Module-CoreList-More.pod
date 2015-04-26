@@ -49,6 +49,6 @@ git
 
 =head3 Track
 
-[[CPAN Authors Request]]
+[[CPAN Authors Request|Tracks]]
 
 =cut
