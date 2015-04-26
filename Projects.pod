@@ -49,6 +49,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 [[File-Path Hacking]]
 
+=item *
+
+[[Evaluate Module-CoreList-More]]
+
 =back
 
 =cut
