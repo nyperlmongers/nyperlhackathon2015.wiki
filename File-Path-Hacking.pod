@@ -30,9 +30,13 @@ See the individual bug reports at the link above.  Windows users:  Several of th
 
 =head3 Participants
 
-=item Jim Keenan, jkeenan at cpan dot org, irc.perl.org: kid51
+=over 4
 
-=item Skye Shaw, shaw -AT- cpan, irc.perl.org: sshaw
+=item * Jim Keenan, jkeenan at cpan dot org, irc.perl.org: kid51
+
+=item * Skye Shaw, shaw -AT- cpan, irc.perl.org: sshaw
+
+=back
 
 =head3 Track
 
