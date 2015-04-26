@@ -49,4 +49,7 @@ To run the rakudo-specific tests, use C<make test>. To run the specification tes
 
 =head2 Participants
 
+Will Coleda, will@coleda.com (Mentor)
+
 Justin DeVuyst, justin@devuyst.com
+
