@@ -65,6 +65,7 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 =head3 Participants
 
 * Yanick Champoux, yanick@cpan.org, yanick
+* Charlie Gonzalez, itcharlie@gmail.com, itcharlie
 
 =head3 Track
 
