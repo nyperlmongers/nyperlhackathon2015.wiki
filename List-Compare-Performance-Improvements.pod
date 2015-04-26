@@ -43,7 +43,7 @@ L<https://metacpan.org/pod/List::Compare>
 
 =head3 Participants
 
-[Enter your name, email address and IRC handle to become the first participant.]
+Jim Keenan; jkeenan at cpan dot org; irc.perl.org: kid51
 
 =head3 Track
 
