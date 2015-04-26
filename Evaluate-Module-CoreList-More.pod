@@ -1,0 +1,54 @@
+=head2 Evaluate Module-CoreList-More
+
+Module-CoreList-More is a library being developed by Perl hacker
+I<perlancar|http://search.cpan.org/~perlancar/>
+to improve the functionality of the existing Module-CoreList library.
+Module-CoreList is distributed both on CPAN and as part of the Perl 5 core
+distribution.
+
+In a L<Perl 5 bug ticket|https://rt.perl.org/Ticket/Display.html?id=124364>,
+the pumpking raised the possibility on bringing the functionality under
+development in Module-CoreList-More directly into Module-CoreList.  The
+developer requested that more people study the Module-CoreList-More code and
+provide feedback.
+
+B<Hackathon Goals:>  Study Module-CoreList-More code in relation to existing
+Module-CoreList code and provide feedback.
+
+=head3 Resources
+
+=over 4
+
+=item * CPAN Sites
+
+L<Module-CoreList-More on search.cpan.org|http://search.cpan.org/~perlancar/Module-CoreList-More-0.05/>
+
+L<Module-CoreList-More on metacpan.org|https://metacpan.org/pod/Module::CoreList::More>
+
+L<Module-CoreList on search.cpan.org|http://search.cpan.org/dist/Module-CoreList/>
+
+L<Module-CoreList on metacpan.org|https://metacpan.org/pod/Module::CoreList>
+
+=item * Source Code Repository
+
+L<github|https://github.com/perlancar/perl-Module-CoreList-More/tree/master/lib/Module/CoreList>
+
+=item * Version Control System
+
+git
+
+=back
+
+=head3 Tasks
+
+[Describe individual tasks here.]
+
+=head3 Participants
+
+[Enter your name, email address and IRC handle to be the first participant.]
+
+=head3 Track
+
+[[CPAN Authors Request]]
+
+=cut
