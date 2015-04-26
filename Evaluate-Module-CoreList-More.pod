@@ -1,12 +1,12 @@
 =head2 Evaluate Module-CoreList-More
 
 Module-CoreList-More is a library being developed by Perl hacker
-I<perlancar|http://search.cpan.org/~perlancar/>
+L<perlancar|http://search.cpan.org/~perlancar/>
 to improve the functionality of the existing Module-CoreList library.
 Module-CoreList is distributed both on CPAN and as part of the Perl 5 core
 distribution.
 
-In a L<Perl 5 bug ticket|https://rt.perl.org/Ticket/Display.html?id=124364>,
+In a L<recent Perl 5 bug ticket|https://rt.perl.org/Ticket/Display.html?id=124364>,
 the pumpking raised the possibility on bringing the functionality under
 development in Module-CoreList-More directly into Module-CoreList.  The
 developer requested that more people study the Module-CoreList-More code and
@@ -36,6 +36,10 @@ L<github|https://github.com/perlancar/perl-Module-CoreList-More/tree/master/lib/
 =item * Version Control System
 
 git
+
+=item * Perl 5 Bug Queue
+
+L<RT #124364|https://rt.perl.org/Ticket/Display.html?id=124364>
 
 =back
 
