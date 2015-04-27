@@ -53,6 +53,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 [[Evaluate Module-CoreList-More]]
 
+=item *
+
+[[Docker Perl Hacking]]
+
 =back
 
 =cut
