@@ -24,6 +24,8 @@ MetaCPAN has lots of areas to work on, including Perl, JavaScript, CSS (Bootstra
 
 These would work much like Github's shortcuts.  For instance "gp" would link to the Github pull requests for this release (if it's on Github). "ga" would link to the release author's page.  "gr" would like to the release page (if you're on a module page, for instance).
 
+UPDATE: Keyboard shortcuts have now been added to MetaCPAN, but we need to add more.  This would involve brainstorming which shortcuts might be helpful and whether any of the existing shortcuts need to be assigned to new keys.
+
 =item * Adding MetaCPAN support to GitHub::MergeVelocity (Perl)
 
 This is a tool for determining how likely it is that your pull request will be merged into a given repository.  With MetaCPAN support, we could add a --pauseid flag to the CLI.  This would then find all the GitHub repositories among an author's latest releases and then score each of these repos based on how friendly they are to pull requests.
