@@ -44,7 +44,7 @@ From discussion on the perl.module-authors list.  See: L<Backlinks box for MetaC
 
 =item * "Fixing bugs in ElasticSearchX::Model"
 
-L<ElasticSearchX::Model>|https://metacpan.org/pod/ElasticSearchX::Model has now been upgraded to Elasticsearch 1.x, but there are still some outstanding bugs being reported by Travis.  To fix this you'd need to install Elasticsearch locally and do some research into breaking changes when Elasticsearch upgraded to 1.0
+L<ElasticSearchX::Model|https://metacpan.org/pod/ElasticSearchX::Model> has now been upgraded to Elasticsearch 1.x, but there are still some outstanding bugs being reported by Travis.  To fix this you'd need to install Elasticsearch locally and do some research into breaking changes when Elasticsearch upgraded to 1.0
 
 =back
 
