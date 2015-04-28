@@ -57,6 +57,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 [[Docker Perl Hacking]]
 
+=item *
+
+[[Clearing the Dist::Zilla Bug Queue]]
+
 =back
 
 =cut
