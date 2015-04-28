@@ -31,6 +31,7 @@ The isolation level provided by Docker makes it easy to be *sure* that each CPAN
 =head3 Participants
 
 Peter Martini, petercmartini@gmail.com
+Jaron Rubenstein, jaron-cpan@rubensteintech.com
 
 =head3 Track
 
