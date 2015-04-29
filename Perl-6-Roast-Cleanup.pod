@@ -60,3 +60,5 @@ Now that you have a working copy of Perl 6 locally, check out L<http://examples.
 Will Coleda, will@coleda.com (Mentor)
 
 Justin DeVuyst, justin@devuyst.com
+
+Steve Lembark <lembark@wrkhors.com> (Mentor, sort of...)
