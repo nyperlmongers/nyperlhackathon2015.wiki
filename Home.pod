@@ -48,6 +48,8 @@ Subways:  IRT 4, 5 or 6 to 59th Street.  BMT N or R train to Lexington Avenue.  
 
 =item * Platinum Sponsor: B<Bloomberg, L.P.>
 
+=item * Gold Sponsor: L<RubensteinTech|http://www.rubensteintech.com/>
+
 =item * Silver Sponsor: L<PerlTricks.com|http://perltricks.com>
 
 =back
