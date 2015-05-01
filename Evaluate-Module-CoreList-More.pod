@@ -49,7 +49,8 @@ L<RT #124364|https://rt.perl.org/Ticket/Display.html?id=124364>
 
 =head3 Participants
 
-[Enter your name, email address and IRC handle to be the first participant.]
+Yary Hluchan email: yary@cpan.org  IRC: yary
+
 
 =head3 Track
 
