@@ -60,7 +60,44 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 =back
 
 
-=head3 List of cpan distributions will be posted here:
+=head3 List of cpan distributions:
+
+* Fuse  => https://github.com/dpavlin/perl-fuse
+
+* RPC-XML  =>  https://github.com/rjray/rpc-xml
+
+* Proc-ProcessTable  => https://github.com/jwbargsten/perl-proc-processtable
+
+* Text-Xslate =>  https://github.com/xslate/p5-Text-Xslate
+
+* TimeDate  =>  https://github.com/gbarr/perl-TimeDate
+
+* GDGraph  =>  https://github.com/ruz/GDGraph
+
+* Perl-Critic  =>  https://github.com/Perl-Critic/Perl-Critic
+
+* AnyEvent-JSONRPC  => https://github.com/pmakholm/anyevent-jsonrpc-perl
+
+* Tatsumaki  => https://github.com/miyagawa/Tatsumaki
+
+* Win32-OLE  =>   https://github.com/jandubois/win32-ole
+
+* Net-Amazon-S3 => https://github.com/pfig/net-amazon-s3
+
+* Encode  =>  https://github.com/dankogai/p5-encode
+
+* Archive-Zip  =>  https://github.com/redhotpenguin/perl-Archive-Zip-svn
+
+* YAML-LibYAML  =>   https://github.com/ingydotnet/yaml-libyaml-pm
+
+* Template-Toolkit  => https://github.com/abw/Template2
+
+* Tk   =>  https://github.com/eserte/perl-tk
+
+* libwww-perl  =>  https://github.com/libwww-perl/libwww-perl
+
+* Dancer  => https://github.com/PerlDancer/Dancer
+
 
 =head3 Participants
 
