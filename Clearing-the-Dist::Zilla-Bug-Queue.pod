@@ -23,4 +23,5 @@ make sure L<pulls|https://github.com/rjbs/Dist-Zilla/pulls> are tested and apply
 =head3 Participants
 
 rjbs (Ricardo Signes)
+
 dha (David H. Adler)
