@@ -62,6 +62,8 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 
 =head3 List of cpan distributions:
 
+* Distro Name  => Git Hub URL
+
 * Fuse  => https://github.com/dpavlin/perl-fuse
 
 * RPC-XML  =>  https://github.com/rjray/rpc-xml
