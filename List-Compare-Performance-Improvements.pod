@@ -45,6 +45,8 @@ L<https://metacpan.org/pod/List::Compare>
 
 Jim Keenan; jkeenan at cpan dot org; irc.perl.org: kid51
 
+dha (David H. Adler)
+
 =head3 Track
 
 [[CPAN Authors Requests|Tracks]]
