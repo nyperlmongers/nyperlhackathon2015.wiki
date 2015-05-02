@@ -67,6 +67,6 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 When creating a patch or pull request, please include C<#NYPerlHackathon> in the commit message so that the world knows what we accomplished here today.
 
-Post a brief description of results, including links to any patches, bug tickets, issues, etc., on the individual project page.  See, for example L<https://github.com/nyperlmongers/nyperlhackathon2015/wiki/CPAN-Meta-YAML-in-Perl-5-Core-Distribution#RESOLUTION|what ether posted for CPAN-Meta-YAML>.
+Post a brief description of results, including links to any patches, bug tickets, issues, etc., on the individual project page.  See, for example [[CPAN-Meta-YAML-in-Perl-5-Core-Distribution#RESOLUTION]].
 
 =cut
