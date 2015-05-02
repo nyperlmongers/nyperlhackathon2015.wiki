@@ -6,7 +6,7 @@ We will use this wiki to organize our second New York Perl Hackathon much as we 
 
 =head1 Date
 
-Saturday, May 02, 2015  ( 10:00 AM EST - 5:00 PM EST  )
+Saturday, May 02, 2015  ( 10:00 AM EDT - 5:00 PM EDT  )
 
 =head1 Location
 
