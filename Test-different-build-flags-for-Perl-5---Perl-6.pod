@@ -8,6 +8,8 @@ If you know more C than Perl or want to hack on the actual interpreters, try to 
 
 =item * git://perl5.git.perl.org/perl.git
 
+=item * https://github.com/nyperlmongers/nyperlhackathon2015/wiki/Perl-6-Roast-Cleanup
+
 =back
 
 =head3 Tasks
@@ -16,11 +18,7 @@ Tooling around with using or enhancing the official 'perl' base for Docker
 
 =over 4
 
-=item * Adding support for older versions of Perl
-
-https://github.com/Perl/docker-perl/issues/11 if its not done by Saturday.  docker-perl is just a list of Dockerfiles for how to build Perl versions on Docker, and https://github.com/docker-library/official-images lists which of those are officially listed/cached under Docker's 'perl' namespace.  It's useful to have Dockerfiles that pass all tests for lots of older versions even if they're not listed as maintained or even on the official server.
-
-=item * Build it!
+=item * Build Perl 5
 
 For Perl 5, to get started:
 
@@ -34,6 +32,10 @@ If you're on linux, this is also helpful:
 
     make -j$(nproc)
     TEST_JOBS=$(nproc) make test_harness
+
+=item * Build Perl 6 (Rakudo)
+
+https://github.com/nyperlmongers/nyperlhackathon2015/wiki/Perl-6-Roast-Cleanup
 
 =back
 
