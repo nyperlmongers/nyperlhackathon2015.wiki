@@ -53,4 +53,8 @@ Mark Phelan; phelanm
 
 [[CPAN Authors Requests|Tracks]]
 
+=head3 Results
+
+kid51:  Placed on L<https://github.com/jkeenan/compare-git-versions|github.com> a documented version of the tool I used to simultaneously test and benchmark individual functions within List-Compare.
+
 =cut
