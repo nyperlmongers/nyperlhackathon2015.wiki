@@ -45,12 +45,11 @@ L<RT #124364|https://rt.perl.org/Ticket/Display.html?id=124364>
 
 =head3 Tasks
 
-[Describe individual tasks here.]
+Comment on Module-CoreList-More's suitability for merging into the core Module-CoreList, and suggest improvements.
 
 =head3 Participants
 
-Yary Hluchan email: yary@cpan.org  IRC: yary
-
+Yary Hluchan email: yary@cpan.org  IRC: yary - Created a pull request L<here|https://github.com/perlancar/perl-Module-CoreList-More/pull/2> and added comments to the ticket L<RT #124364|https://rt.perl.org/Ticket/Display.html?id=124364> mentioned above.
 
 =head3 Track
 
