@@ -63,4 +63,10 @@ You can use  [[POD Skeleton for New York Perl Hackathon Projects]], modified to 
 
 =back
 
+=head2 Results
+
+When creating a patch or pull request, please include C<#NYPerlHackathon> in the commit message so that the world knows what we accomplished here today.
+
+Post a brief description of results, including links to any patches, bug tickets, issues, etc., on the individual project page.
+
 =cut
