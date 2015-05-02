@@ -30,7 +30,7 @@ If you want to be able to get an head start, you'll want to bring a laptop that 
 
 =item * Clone Rakudo
 
-C<git@github.com:rakudo/rakudo.git> is the ssh clone url from github. 
+C<https://github.com/rakudo/rakudo.git> is the https clone url from github. 
 
 =item * Build Rakudo
 
