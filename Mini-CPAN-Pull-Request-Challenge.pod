@@ -107,6 +107,8 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 
 * Charlie Gonzalez, itcharlie@gmail.com, itcharlie
 
+* Brad Oaks, bradoaks@pobox.com, bradoaks
+
 =head3 Track
 
 [[ Cpan Pull Request Challenge|Tracks]]
