@@ -38,6 +38,8 @@ See the individual bug reports at the link above.  Windows users:  Several of th
 
 =item * Yary Hluchan email: yary AT cpan.org  IRC: yary
 
+=item * Richard Elberger email: riche AT cpan.org
+
 =back
 
 =head3 Track
