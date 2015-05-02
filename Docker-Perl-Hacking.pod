@@ -28,6 +28,12 @@ The isolation level provided by Docker makes it easy to be *sure* that each CPAN
 
 =back
 
+=head3 Progress
+
+3 separate people (one being the maintainer) submitted patches to the project to get older versions up and running, and Jaron found an issue with SELinux on Fedora causing versions prior to 5.20 to fail some tests.
+
+Left to do is a pull request to docker-library/official-images to have them added to the official repository, which will happen after a full, clean build of all of the versions in master.
+
 =head3 Participants
 
 Peter Martini, petercmartini@gmail.com
