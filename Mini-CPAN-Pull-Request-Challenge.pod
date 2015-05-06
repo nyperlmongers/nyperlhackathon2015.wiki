@@ -105,7 +105,7 @@ A list of cpan distributions will be posted on this same page 1 day before the h
 
 * Yanick Champoux, yanick@cpan.org, yanick  (did Dancer/session patch, Dancer2::Delayed::Response patch, Text::Xslate Mouse-to-Moo conversion)
 
-* Charlie Gonzalez, itcharlie@gmail.com, itcharlie
+* Charlie Gonzalez, itcharlie@gmail.com, itcharlie ( Attempted to install GD::Graph , Pair Programming with Yanick on Dancer2::Delayed::Response patch, Text::Xslate Mouse-to-Moo conversion )
 
 * Brad Oaks, bradoaks@gmail.com, bradoaks
 
