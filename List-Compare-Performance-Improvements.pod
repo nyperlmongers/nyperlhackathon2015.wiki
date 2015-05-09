@@ -57,4 +57,6 @@ Mark Phelan; phelanm
 
 I<kid51:>  Placed on L<https://github.com/jkeenan/compare-git-versions> a documented version of the tool I used to simultaneously test and benchmark individual functions within List-Compare.
 
+I<kid51:>  Mich Rawson filed a pull request for revisions to C<is_LsubsetR()>.  After reviewing it and writing benchmarks, I applied it as a patch and uploaded L<http://search.cpan.org/~jkeenan/List-Compare-0.50/|List-Compare version 0.50> to CPAN.
+
 =cut
